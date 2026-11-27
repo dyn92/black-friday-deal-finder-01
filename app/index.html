@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DealHound · Black Friday 2026 deal finder</title>
+<meta name="description" content="Black Friday and Cyber Monday deals checked today, with an honest verdict on each one. Search and filter by category, store and discount.">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="#/">DealHound</a>
+    <p class="tagline">Black Friday 2026, checked today — and honest about which deals are real.</p>
+  </div>
+</header>
+
+<section class="controls wrap" aria-label="Find a deal">
+  <div class="search-row">
+    <label class="search-label" for="search">Search deals</label>
+    <input id="search" type="search" placeholder="Try “AirPods”, “OLED”, “Dyson”…">
+  </div>
+  <div id="category-chips" class="chips" role="group" aria-label="Category"></div>
+  <div class="filters">
+    <label>Store
+      <select id="store-filter">
+        <option value="All">All stores</option>
+        <option>Amazon</option>
+        <option>Best Buy</option>
+        <option>Walmart</option>
+        <option>Target</option>
+      </select>
+    </label>
+    <label>Minimum discount
+      <select id="discount-filter">
+        <option value="0">Any discount</option>
+        <option value="25">25% off or more</option>
+        <option value="40">40% off or more</option>
+        <option value="50">50% off or more</option>
+      </select>
+    </label>
+    <label>Verdict
+      <select id="verdict-filter">
+        <option value="all">Any verdict</option>
+        <option value="new-low">New lows only</option>
+        <option value="strong">Strong prices</option>
+        <option value="good">Good prices</option>
+      </select>
+    </label>
+    <label>Sort by
+      <select id="sort">
+        <option value="best">Best deals first</option>
+        <option value="discount">Biggest % off</option>
+        <option value="savings">Biggest $ saving</option>
+        <option value="price-low">Lowest price</option>
+        <option value="price-high">Highest price</option>
+      </select>
+    </label>
+    <button id="clear-filters" type="button">Clear filters</button>
+  </div>
+  <p id="count-line" class="count" aria-live="polite"></p>
+</section>
+
+<main id="app" class="wrap"></main>
+
+<footer class="wrap">
+  <h2>How we check a deal</h2>
+  <p>Every price on this board was read on Black Friday, 27 November 2026, from the store's own announcement or a deals source that names the store and the price. Each card says when it was checked and where it was read. The verdict is our honest call: <strong>New low</strong> means the lowest price tracked anywhere; <strong>Strong price</strong> means a deep cut on a current model; <strong>Good price</strong> means a real saving that is not the cheapest it has ever been. Prices move fast — the store's page is the final word.</p>
+  <p>DealHound is an independent board. Store names belong to their owners; links go to the store so you can check the price yourself before you buy.</p>
+</footer>
+</body>
+</html>
